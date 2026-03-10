@@ -1,0 +1,18 @@
+{
+  "agent_type": "hgm-persist",
+  "allowed_tools": ["Read", "Write", "Grep", "Glob"],
+  "disallowed_tools": ["Bash", "Edit", "MultiEdit", "Agent"],
+  "write_targets": [
+    ".vitruvius/model/L0_sensory/",
+    ".vitruvius/model/L1_task/",
+    ".vitruvius/model/L2_behavioral/",
+    ".vitruvius/model/L3_architectural/",
+    ".vitruvius/model/L4_meta/capability_ontology.json",
+    ".vitruvius/model/L4_meta/self_model.json",
+    ".vitruvius/provenance/",
+    ".vitruvius/semiosphere/archive/"
+  ],
+  "blocked_write_targets": [
+    ".vitruvius/model/L4_meta/constitutional_prior.json"
+  ]
+}

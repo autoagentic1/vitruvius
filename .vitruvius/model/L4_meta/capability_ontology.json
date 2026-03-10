@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1.0",
+  "capabilities": {
+    "code_writing": {"confidence": 0.85},
+    "test_writing": {"confidence": 0.80},
+    "debugging": {"confidence": 0.75},
+    "refactoring": {"confidence": 0.70},
+    "architectural_design": {"confidence": 0.55}
+  },
+  "competency_frontier": []
+}

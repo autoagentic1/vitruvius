@@ -1,0 +1,5 @@
+{
+  "schema_version": "0.1.0",
+  "note": "Expected test outcomes. Updated by inferencer from observed baselines.",
+  "expectations": {}
+}

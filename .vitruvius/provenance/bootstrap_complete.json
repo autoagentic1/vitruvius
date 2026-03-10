@@ -1,0 +1,27 @@
+{
+  "event": "bootstrap_complete",
+  "timestamp": "2026-03-10",
+  "version": "0.2.0",
+  "phases_complete": [0, 1, 2, 3, 4, 5],
+  "subagents": [
+    "observer", "inferencer", "executor", "evaluator", "self-model",
+    "smp-controller", "bifurcation-coordinator", "branch-evaluator",
+    "approach-executor", "diagnostic-runner", "forager",
+    "blanket-auditor", "hgm-persist"
+  ],
+  "hooks": [
+    "blanket_validator.sh", "constitutional_guard.sh", "smp_level_guard.sh",
+    "executor_audit.sh", "approach_executor_guard.sh",
+    "post_execution_log.sh", "post_merge_resolution.sh",
+    "parameter_modification_logger.sh", "post_execution_check.sh",
+    "blanket_integrity_check.sh"
+  ],
+  "skills": [
+    "core-loop", "tdd-workflow", "bifurcation-workflow",
+    "smp-workflow", "anti-optimization-trap", "smp-level2-workflow",
+    "blanket-integrity", "criticality-monitor", "memory-curation"
+  ],
+  "smp_enabled_levels": [0, 1],
+  "smp_human_gated_levels": [2, 3, 4],
+  "notes": "SMP Level 2 requires human enablement via smp_state.json. Levels 3–4 always human-gated."
+}

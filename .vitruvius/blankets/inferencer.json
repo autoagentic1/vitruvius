@@ -1,0 +1,6 @@
+{
+  "agent_type": "inferencer",
+  "allowed_tools": ["Read", "Grep"],
+  "disallowed_tools": ["Write", "Edit", "Bash", "Agent"],
+  "write_targets": []
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "0.1.0",
+  "task_types": [
+    "feature_implementation",
+    "bug_fix",
+    "refactoring",
+    "testing",
+    "architectural_change",
+    "documentation",
+    "performance_optimization"
+  ],
+  "decomposition_patterns": {}
+}

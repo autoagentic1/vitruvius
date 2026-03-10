@@ -1,0 +1,36 @@
+{
+  "L0_sensory": {
+    "test_result_pass_fail": 0.95,
+    "test_result_timing": 0.70,
+    "type_error": 0.98,
+    "lint_warning": 0.80,
+    "benchmark_score": 0.75,
+    "file_hash": 1.0,
+    "lsp_diagnostic": 0.90,
+    "ci_pipeline_status": 0.85
+  },
+  "L1_task": {
+    "task_decomposition": 0.55,
+    "subtask_dependency": 0.65,
+    "effort_estimate": 0.35,
+    "file_change_scope": 0.60
+  },
+  "L2_behavioral": {
+    "heuristic_match": 0.45,
+    "strategy_selection": 0.50,
+    "simulation_outcome": 0.40,
+    "refactoring_pattern": 0.55,
+    "debugging_approach": 0.50
+  },
+  "L3_architectural": {
+    "interface_contract": 0.80,
+    "module_topology": 0.70,
+    "dependency_direction": 0.75,
+    "performance_model": 0.45
+  },
+  "L4_meta": {
+    "constitutional_prior": 1.0,
+    "capability_estimate": 0.40,
+    "self_model_accuracy": 0.35
+  }
+}

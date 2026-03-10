@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "bifurcation_record_schema": {
+    "bifurcation_id": "string — bif_YYYYMMDD_HHMMSS_NNN",
+    "timestamp": "ISO8601",
+    "trigger_pe_id": "string — references .vitruvius/prediction_errors/",
+    "hgm_layer": "integer 0-3",
+    "decision_description": "string",
+    "candidate_policies": [
+      {
+        "policy_id": "string",
+        "description": "string",
+        "worktree_path": "string",
+        "branch_name": "string"
+      }
+    ],
+    "branches": [
+      {
+        "branch_id": "string",
+        "policy_id": "string",
+        "worktree_path": "string",
+        "status": "pending|running|complete|timeout|error",
+        "evaluation": "BranchEvaluation object or null"
+      }
+    ],
+    "status": "open|resolved|timeout|escalated",
+    "selected_branch": "string or null",
+    "resolution_timestamp": "ISO8601 or null",
+    "resolution_pe": "float — |predicted - actual|",
+    "precision_updates": {}
+  },
+  "max_branches": 4,
+  "timeout_minutes": 30,
+  "depth_limits": {
+    "L0": 16,
+    "L1": 8,
+    "L2": 4,
+    "L3": 2,
+    "L4": 1
+  }
+}

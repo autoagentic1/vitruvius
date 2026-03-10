@@ -1,0 +1,6 @@
+{
+  "agent_type": "bifurcation-coordinator",
+  "allowed_tools": ["Agent", "Bash", "Read", "Write", "Glob"],
+  "disallowed_tools": ["Edit", "MultiEdit"],
+  "write_targets": [".vitruvius/bifurcations/", ".vitruvius/precision.json"]
+}

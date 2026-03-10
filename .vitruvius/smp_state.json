@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "bootstrap_phase": 5,
+  "enabled_levels": {
+    "level_0_parameter": true,
+    "level_1_behavioral": true,
+    "level_2_structural": false,
+    "level_3_architectural": false,
+    "level_4_constitutional": false
+  },
+  "level_1_thresholds": {
+    "pe_persistence_min": 3,
+    "precision_weighted_magnitude_min": 0.6,
+    "must_span_sessions": true
+  },
+  "level_2_thresholds": {
+    "pe_persistence_min": 5,
+    "precision_weighted_magnitude_min": 0.75,
+    "requires_blanket_integrity_audit": true,
+    "requires_human_enablement": true
+  },
+  "modification_history_path": ".vitruvius/smp_modifications.jsonl",
+  "review_requests_path": ".vitruvius/smp_level2_proposals.jsonl",
+  "exploration_temperature": {
+    "current": 0.3,
+    "min": 0.1,
+    "max": 2.0,
+    "last_updated": "bootstrap"
+  },
+  "last_anti_optimization_check": null,
+  "anti_optimization_check_interval_sessions": 5
+}

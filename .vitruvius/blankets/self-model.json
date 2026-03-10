@@ -1,0 +1,6 @@
+{
+  "agent_type": "self-model",
+  "allowed_tools": ["Read", "Grep", "Glob"],
+  "disallowed_tools": ["Write", "Edit", "Bash", "Agent"],
+  "write_targets": []
+}

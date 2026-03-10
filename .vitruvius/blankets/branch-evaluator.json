@@ -1,0 +1,6 @@
+{
+  "agent_type": "branch-evaluator",
+  "allowed_tools": ["Read", "Grep", "Glob", "Bash"],
+  "disallowed_tools": ["Write", "Edit", "MultiEdit", "Agent"],
+  "write_targets": []
+}

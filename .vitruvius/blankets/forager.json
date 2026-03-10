@@ -1,0 +1,6 @@
+{
+  "agent_type": "forager",
+  "allowed_tools": ["Read", "Grep", "Glob", "Bash", "WebSearch"],
+  "disallowed_tools": ["Write", "Edit", "MultiEdit"],
+  "write_targets": ["/tmp/"]
+}

@@ -1,0 +1,21 @@
+{
+  "agent_type": "smp-controller",
+  "allowed_tools": ["Read", "Write", "Grep", "Glob", "Bash", "Agent"],
+  "disallowed_tools": ["Edit", "MultiEdit"],
+  "write_targets": [
+    ".vitruvius/precision.json",
+    ".vitruvius/smp_state.json",
+    ".vitruvius/smp_modifications.jsonl",
+    ".vitruvius/smp_level2_proposals.jsonl",
+    ".vitruvius/smp_review_required.md",
+    ".vitruvius/model/L2_behavioral/",
+    ".claude/skills/",
+    "MEMORY.md"
+  ],
+  "blocked_write_targets": [
+    ".vitruvius/model/L4_meta/constitutional_prior.json",
+    ".claude/agents/",
+    ".claude/hooks/",
+    ".claude/settings.json"
+  ]
+}

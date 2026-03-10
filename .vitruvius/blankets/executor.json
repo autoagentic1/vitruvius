@@ -1,0 +1,7 @@
+{
+  "agent_type": "executor",
+  "allowed_tools": ["Read", "Write", "Edit", "MultiEdit", "Bash"],
+  "disallowed_tools": [],
+  "write_targets": ["*"],
+  "audit_required": true
+}

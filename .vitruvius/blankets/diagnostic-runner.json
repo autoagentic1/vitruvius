@@ -1,0 +1,6 @@
+{
+  "agent_type": "diagnostic-runner",
+  "allowed_tools": ["Read", "Grep", "Glob", "Bash", "Write"],
+  "disallowed_tools": ["Edit", "MultiEdit", "Agent"],
+  "write_targets": ["/tmp/", ".vitruvius/semiosphere/"]
+}

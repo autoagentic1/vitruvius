@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1.0",
+  "strategies": {
+    "tdd_workflow": {
+      "activation_conditions": ["feature_implementation", "bug_fix"],
+      "precision": 0.55,
+      "success_count": 0,
+      "failure_count": 0
+    }
+  }
+}

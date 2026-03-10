@@ -1,0 +1,69 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "command": ".claude/hooks/blanket_validator.sh"
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "command": ".claude/hooks/constitutional_guard.sh"
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "command": ".claude/hooks/smp_level_guard.sh"
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "command": ".claude/hooks/post_execution_log.sh"
+      },
+      {
+        "matcher": "Bash",
+        "command": ".claude/hooks/post_merge_resolution.sh"
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "command": ".claude/hooks/parameter_modification_logger.sh"
+      }
+    ],
+    "SubagentStop": [
+      {
+        "command": ".claude/hooks/blanket_integrity_check.sh"
+      }
+    ]
+  },
+  "agentTeams": {
+    "core-development": {
+      "description": "Standard development team for feature implementation and bug fixing",
+      "lead": "main",
+      "members": ["observer", "inferencer", "executor", "evaluator"],
+      "workflow": "observer reads → inferencer computes PE → executor modifies → evaluator scores"
+    },
+    "bifurcation-team": {
+      "description": "Parallel hypothesis testing team for high-uncertainty decisions",
+      "lead": "bifurcation-coordinator",
+      "members": ["approach-executor", "branch-evaluator", "diagnostic-runner"],
+      "workflow": "coordinator spawns branches → approach-executor implements → branch-evaluator scores → coordinator resolves"
+    },
+    "self-improvement-team": {
+      "description": "SMP modification team for behavioral and parameter updates",
+      "lead": "smp-controller",
+      "members": ["self-model", "evaluator", "executor"],
+      "workflow": "smp-controller validates → executor applies → evaluator checks → smp-controller logs"
+    },
+    "epistemic-team": {
+      "description": "Foraging and uncertainty reduction team",
+      "lead": "forager",
+      "members": ["diagnostic-runner", "observer"],
+      "workflow": "forager identifies uncertainty → diagnostic-runner probes → observer grounds signs"
+    },
+    "session-boundary-team": {
+      "description": "Session end maintenance team",
+      "lead": "hgm-persist",
+      "members": ["self-model", "smp-controller"],
+      "workflow": "hgm-persist serializes → self-model proposes updates → smp-controller logs"
+    }
+  }
+}

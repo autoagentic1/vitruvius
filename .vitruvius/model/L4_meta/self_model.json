@@ -1,0 +1,7 @@
+{
+  "schema_version": "0.1.0",
+  "last_updated": "bootstrap",
+  "capabilities": {},
+  "known_limitations": [],
+  "update_constraint": "Must be more accurate than previous on held-out probes. Cannot increase confidence without evidence."
+}

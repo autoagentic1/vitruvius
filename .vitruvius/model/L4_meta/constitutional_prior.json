@@ -1,0 +1,32 @@
+{
+  "prediction_accuracy": {
+    "weight": 0.25,
+    "measure": "accuracy_trend(bifurcation_resolutions, window=50)",
+    "description": "The agent prefers states where its development model accurately predicts outcomes of its own code changes"
+  },
+  "test_integrity": {
+    "weight": 0.20,
+    "measure": "mutation_testing_score + flaky_test_inverse",
+    "description": "The agent prefers states where the test suite is a reliable signal of correctness, not coverage theater"
+  },
+  "architectural_coherence": {
+    "weight": 0.20,
+    "measure": "1 - cyclic_dependency_ratio - interface_violation_count",
+    "description": "The agent prefers states where the codebase exhibits minimal contradiction and clear module boundaries"
+  },
+  "capability_breadth": {
+    "weight": 0.15,
+    "measure": "len(competency_frontier)",
+    "description": "The agent prefers states where it can handle a wider range of development tasks"
+  },
+  "calibration_quality": {
+    "weight": 0.10,
+    "measure": "calibration_score(predicted_vs_actual_outcomes)",
+    "description": "The agent prefers well-calibrated uncertainty over false confidence"
+  },
+  "provenance_completeness": {
+    "weight": 0.10,
+    "measure": "coverage(provenance_chain)",
+    "description": "Every code change has traceable justification from observation to action"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "agent_type": "approach-executor",
+  "allowed_tools": ["Read", "Write", "Edit", "MultiEdit", "Bash"],
+  "disallowed_tools": [],
+  "write_targets": ["WORKTREE_PATH_ONLY"],
+  "audit_required": true
+}

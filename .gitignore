@@ -1,0 +1,22 @@
+# Home directory noise
+.CFUserTextEncoding
+.DS_Store
+.zsh_sessions/
+.zshrc
+.local/
+Desktop/
+Documents/
+Downloads/
+Library/
+Movies/
+Music/
+Pictures/
+Public/
+.Trash/
+
+# Claude Code session data (not part of VITRUVIUS architecture)
+.claude.json
+.claude/projects/
+.claude/cache/
+.claude/statsig/
+.claude/todos/
